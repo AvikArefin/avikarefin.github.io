@@ -10,13 +10,33 @@
     :root { color-scheme: light dark; }
     :root[data-theme="light"] { color-scheme: light; }
     :root[data-theme="dark"] { color-scheme: dark; }
+    * { box-sizing: border-box; }
     body {
-      max-width: 100ch;
-      margin: 0 auto;
-      padding: 2rem 1.25rem 4rem;
-      font: 16px/1.6 system-ui, -apple-system, sans-serif;
+      margin: 0;
+      font: 16px/1.6 "Times New Roman", Times, serif;
     }
-    nav { display: flex; gap: 1rem; align-items: baseline; margin-bottom: 3rem; }
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(36ch, 32vw);
+      min-height: 100vh;
+    }
+    main {
+      max-width: 90ch;
+      width: 100%;
+      margin: 0 auto;
+      padding: 2.5rem clamp(1.5rem, 4vw, 3.5rem) 4rem;
+    }
+    aside {
+      background: color-mix(in srgb, CanvasText 4%, Canvas);
+      border-left: 1px solid color-mix(in srgb, CanvasText 10%, transparent);
+      padding: 2.5rem clamp(1.5rem, 3vw, 2.5rem) 4rem;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      align-items: baseline;
+    }
     #theme {
       margin-left: auto;
       background: none;
@@ -27,16 +47,15 @@
       cursor: pointer;
       text-decoration: underline;
     }
-    .layout {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 28ch;
-      gap: 3rem;
-      align-items: start;
-    }
     @media (max-width: 760px) {
       .layout {
         grid-template-columns: 1fr;
-        gap: 2.5rem;
+        min-height: 0;
+      }
+      aside {
+        border-left: none;
+        border-top: 1px solid color-mix(in srgb, CanvasText 10%, transparent);
+        padding: 2rem 1.5rem 3rem;
       }
     }
     img { display: block; margin-bottom: 1rem; }
@@ -45,7 +64,7 @@
     h3 { font-size: 0.95rem; margin: 0; font-weight: 600; }
     p { margin: 0.25rem 0 0; }
     section { margin-top: 2.25rem; }
-    aside section { margin-top: 0; }
+    aside section { margin-top: 1.75rem; padding-top: 1.25rem; border-top: 1px solid color-mix(in srgb, CanvasText 12%, transparent); }
     .head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
     .head h2 { margin-bottom: 0; }
     .contacts { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin-top: 0.5rem; font-size: 0.92em; }
@@ -67,13 +86,6 @@
   </script>
 </head>
 <body>
-  <nav aria-label="Projects">
-    <a href="/AtoZAI/">AtoZAI</a>
-    <a href="https://cortextech.dev/services">cortextech</a>
-    <a href="/r8/">r8</a>
-    <button id="theme" type="button" aria-label="Toggle theme"></button>
-  </nav>
-
   <div class="layout">
     <main>
       <header>
@@ -95,40 +107,6 @@
         <p class="muted">CGPA: 3.73</p>
       </section>
 
-      <section aria-labelledby="projects-title">
-        <h2 id="projects-title">Projects</h2>
-
-        <div class="item">
-          <div class="head">
-            <h3>Mtrick + Xscope: A local-first zero configuration ML Tracker</h3>
-            <span class="muted nowrap">Jun 2026 – Present</span>
-          </div>
-          <p>
-            Maintainer of Mtrick and Xscope libraries. A Python-based ultralight machine learning logging tool. Fast and bloat free.
-            <a href="https://pypi.org/project/mtrick/">pypi.org/project/mtrick/</a> ·
-            <a href="https://pypi.org/project/xscope/">pypi.org/project/xscope/</a>
-          </p>
-        </div>
-
-        <div class="item">
-          <div class="head">
-            <h3>Armor Gold Secure Locker App</h3>
-            <span class="muted nowrap">Mar 2025 – Present</span>
-          </div>
-          <p>Worked for Aethes Corporation, USA, for their Aethes Armor Gold Locker App.</p>
-          <p>Implemented WebRTC and WebSocket for real-time video and audio communication between the server and the digital locker.</p>
-        </div>
-
-        <div class="item">
-          <div class="head">
-            <h3>R8</h3>
-            <span class="muted nowrap">Feb 2022 – Present</span>
-          </div>
-          <p>A cross-platform note-taking app that bridges the gap between handwritten and typed text.</p>
-          <p>Demo available at <a href="/r8/">avikarefin.github.io/r8/</a></p>
-        </div>
-      </section>
-
       <section aria-labelledby="competitions-title">
         <h2 id="competitions-title">Competitions</h2>
         <ul>
@@ -137,6 +115,36 @@
           <li>2nd Place in Bangladesh in the JAXA-NASA 5th Kibo Robot Programming Challenge (2024).</li>
           <li>Participated in various university-level and national-level technology and tech-biz competitions, including Marico: Over the Wall and the Turkish Airlines Competition.</li>
         </ul>
+      </section>
+
+      <section aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+
+        <div class="item">
+          <div class="head">
+            <h3>Visionless Soft Robotic Grasping by Touch and RL</h3>
+          </div>
+          <p>Research on visionless soft robotic grasping using tactile feedback and reinforcement learning.</p>
+          <p><a href="https://cortextech.dev/research/visionless-soft-robotic-grasping-by-touch-and-rl/">cortextech.dev/research/visionless-soft-robotic-grasping-by-touch-and-rl/</a></p>
+        </div>
+
+        <div class="item">
+          <div class="head">
+            <h3>Armor Gold Secure Locker App</h3>
+            <span class="muted nowrap">Mar 2025 – Present</span>
+          </div>
+          <p>Worked for Aethes Corporation, USA, for their Aethes Armor Gold Locker App.</p>
+          <p>Implemented WebRTC and WebSocket for real-time video and audio communication between the server and the digital locker, along with an on-device AI runner.</p>
+        </div>
+
+        <div class="item">
+          <div class="head">
+            <h3>R8</h3>
+            <span class="muted nowrap">Feb 2022 – Present</span>
+          </div>
+          <p>Online handwriting detection and handwriting generation model.</p>
+          <p>Demo available at <a href="/r8/">avikarefin.github.io/r8/</a></p>
+        </div>
       </section>
 
       <section aria-labelledby="skills-title">
@@ -150,21 +158,12 @@
         </p>
       </section>
 
-      <section aria-labelledby="affiliations-title">
-        <h2 id="affiliations-title">Affiliations</h2>
-        <ul>
-          <li>Bangladesh Socio Cultural Forum: <a href="https://bscf.dev">bscf.dev</a></li>
-          <li>Cortex Technologies: <a href="https://cortextech.dev/">cortextech.dev</a></li>
-        </ul>
-      </section>
-
       <section aria-labelledby="certifications-title">
         <h2 id="certifications-title">Certifications</h2>
         <ul>
-          <li>Supervised Machine Learning by Andrew Ng (Coursera, Stanford Online)</li>
           <li>Seeds for the Future 2024 Top 10 – Huawei</li>
           <li>4th Internationally in 6th JAXA-NASA Kibo RPC</li>
-          <li>Industrial Training (March 9 – March 26, 2024) at Forbes Marshall</li>
+          <li>Industrial Training at Forbes Marshall (2024)</li>
         </ul>
       </section>
 
@@ -178,6 +177,12 @@
     </main>
 
     <aside>
+      <nav aria-label="Projects">
+        <a href="/AtoZAI/">AtoZAI</a>
+        <a href="https://cortextech.dev/services">cortextech</a>
+        <a href="/r8/">r8</a>
+        <button id="theme" type="button" aria-label="Toggle theme"></button>
+      </nav>
       <section id="log" aria-labelledby="log-title" hidden>
         <div class="head">
           <h2 id="log-title">Recently updated</h2>
