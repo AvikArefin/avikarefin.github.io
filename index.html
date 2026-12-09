@@ -11,7 +11,7 @@
     :root[data-theme="light"] { color-scheme: light; }
     :root[data-theme="dark"] { color-scheme: dark; }
     body {
-      max-width: 60ch;
+      max-width: 100ch;
       margin: 0 auto;
       padding: 2rem 1.25rem 4rem;
       font: 16px/1.6 system-ui, -apple-system, sans-serif;
@@ -27,16 +27,37 @@
       cursor: pointer;
       text-decoration: underline;
     }
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 28ch;
+      gap: 3rem;
+      align-items: start;
+    }
+    @media (max-width: 760px) {
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+    }
     img { display: block; margin-bottom: 1rem; }
-    h1 { font-size: 1.25rem; margin: 0 0 0.25rem; }
-    h2 { font-size: 1rem; margin: 0; }
+    h1 { font-size: 1.35rem; margin: 0 0 0.25rem; }
+    h2 { font-size: 1rem; margin: 0 0 0.75rem; }
+    h3 { font-size: 0.95rem; margin: 0; font-weight: 600; }
     p { margin: 0.25rem 0 0; }
-    section { margin-top: 2.5rem; }
-    .head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.75rem; }
-    ul { list-style: none; padding: 0; margin: 0; }
-    li { margin: 0.5rem 0; }
+    section { margin-top: 2.25rem; }
+    aside section { margin-top: 0; }
+    .head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+    .head h2 { margin-bottom: 0; }
+    .contacts { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin-top: 0.5rem; font-size: 0.92em; }
+    .item { margin-top: 1.1rem; }
+    .item:first-of-type { margin-top: 0; }
+    ul { padding-left: 1.15rem; margin: 0.35rem 0 0; }
+    li { margin: 0.4rem 0; }
+    #updates { list-style: none; padding: 0; margin: 0.75rem 0 0; }
+    #updates li { margin: 0.55rem 0; }
     time { font-variant-numeric: tabular-nums; margin-right: 0.5rem; }
-    .muted { opacity: 0.6; font-size: 0.9em; }
+    .muted { opacity: 0.65; font-size: 0.9em; }
+    .nowrap { white-space: nowrap; }
   </style>
   <script>
     try {
@@ -53,20 +74,119 @@
     <button id="theme" type="button" aria-label="Toggle theme"></button>
   </nav>
 
-  <main>
-    <img src="https://avatars.githubusercontent.com/u/86384286?s=256&v=4" alt="Avik Arefin" width="112" height="112">
-    <h1>Avik Arefin</h1>
-    <p>Helping founders turn device ideas into working prototypes | Cortex Technologies</p>
-    <p class="muted">4th worldwide, JAXA-NASA KRPC 2025<br>Finalist, Seeds for the Future 2024</p>
+  <div class="layout">
+    <main>
+      <header>
+        <img src="https://avatars.githubusercontent.com/u/86384286?s=256&v=4" alt="Avik Arefin" width="112" height="112">
+        <h1>Avik Arefin</h1>
+        <p>Helping founders turn device ideas into working prototypes | Cortex Technologies</p>
+        <div class="contacts muted">
+          <span>+8801887818779</span>
+          <a href="mailto:ame.arefin@gmail.com">ame.arefin@gmail.com</a>
+          <a href="https://linkedin.com/in/avik-arefin">linkedin.com/in/avik-arefin</a>
+          <a href="https://github.com/AvikArefin">github.com/AvikArefin</a>
+        </div>
+      </header>
 
-    <section id="log" aria-labelledby="log-title" hidden>
-      <div class="head">
-        <h2 id="log-title">Recently updated</h2>
-        <a href="/AtoZAI/">All notes</a>
-      </div>
-      <ul id="updates"></ul>
-    </section>
-  </main>
+      <section aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <p><strong>B.Sc. in Mechatronics Engineering</strong></p>
+        <p>Rajshahi University of Engineering &amp; Technology, Bangladesh</p>
+        <p class="muted">CGPA: 3.73</p>
+      </section>
+
+      <section aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+
+        <div class="item">
+          <div class="head">
+            <h3>Mtrick + Xscope: A local-first zero configuration ML Tracker</h3>
+            <span class="muted nowrap">Jun 2026 – Present</span>
+          </div>
+          <p>
+            Maintainer of Mtrick and Xscope libraries. A Python-based ultralight machine learning logging tool. Fast and bloat free.
+            <a href="https://pypi.org/project/mtrick/">pypi.org/project/mtrick/</a> ·
+            <a href="https://pypi.org/project/xscope/">pypi.org/project/xscope/</a>
+          </p>
+        </div>
+
+        <div class="item">
+          <div class="head">
+            <h3>Armor Gold Secure Locker App</h3>
+            <span class="muted nowrap">Mar 2025 – Present</span>
+          </div>
+          <p>Worked for Aethes Corporation, USA, for their Aethes Armor Gold Locker App.</p>
+          <p>Implemented WebRTC and WebSocket for real-time video and audio communication between the server and the digital locker.</p>
+        </div>
+
+        <div class="item">
+          <div class="head">
+            <h3>R8</h3>
+            <span class="muted nowrap">Feb 2022 – Present</span>
+          </div>
+          <p>A cross-platform note-taking app that bridges the gap between handwritten and typed text.</p>
+          <p>Demo available at <a href="/r8/">avikarefin.github.io/r8/</a></p>
+        </div>
+      </section>
+
+      <section aria-labelledby="competitions-title">
+        <h2 id="competitions-title">Competitions</h2>
+        <ul>
+          <li>4th Place in the World in the Japan Aerospace Exploration Agency (JAXA) and National Aeronautics and Space Administration (NASA) 6th Kibo Robot Programming Challenge (2025).</li>
+          <li>Finalist of Seeds for the Future Bangladesh 2024 by Huawei; represented Team Bangladesh in the South Pacific region of the Tech4Good competition held by Huawei and secured a top 10 position as a team in China.</li>
+          <li>2nd Place in Bangladesh in the JAXA-NASA 5th Kibo Robot Programming Challenge (2024).</li>
+          <li>Participated in various university-level and national-level technology and tech-biz competitions, including Marico: Over the Wall and the Turkish Airlines Competition.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="skills-title">
+        <h2 id="skills-title">Technical Skills</h2>
+        <p>
+          <strong>Languages:</strong> Dart, Python<br>
+          <strong>Technologies:</strong> PyTorch, TensorFlow, Genesis Simulation, RSL_RL, Git, Flutter, Android Studio, VSCode<br>
+          <strong>Game Engine:</strong> Godot<br>
+          <strong>CAD &amp; Simulation:</strong> Fusion, FluidSim<br>
+          <strong>Productivity:</strong> Office Suite (Word, PowerPoint, Excel), Canva, Notion, LaTeX
+        </p>
+      </section>
+
+      <section aria-labelledby="affiliations-title">
+        <h2 id="affiliations-title">Affiliations</h2>
+        <ul>
+          <li>Bangladesh Socio Cultural Forum: <a href="https://bscf.dev">bscf.dev</a></li>
+          <li>Cortex Technologies: <a href="https://cortextech.dev/">cortextech.dev</a></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="certifications-title">
+        <h2 id="certifications-title">Certifications</h2>
+        <ul>
+          <li>Supervised Machine Learning by Andrew Ng (Coursera, Stanford Online)</li>
+          <li>Seeds for the Future 2024 Top 10 – Huawei</li>
+          <li>4th Internationally in 6th JAXA-NASA Kibo RPC</li>
+          <li>Industrial Training (March 9 – March 26, 2024) at Forbes Marshall</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="reference-title">
+        <h2 id="reference-title">Reference</h2>
+        <p><strong>Mizanul Chowdhury</strong></p>
+        <p>Technical Expert and NASA Astrobee Scientist, Technology Roadmap, NASA/MIT Zero Robotics Project</p>
+        <p class="muted">Massachusetts Institute of Technology · Full-time</p>
+        <p><a href="mailto:mizanul.chowdhury@gmail.com">mizanul.chowdhury@gmail.com</a></p>
+      </section>
+    </main>
+
+    <aside>
+      <section id="log" aria-labelledby="log-title" hidden>
+        <div class="head">
+          <h2 id="log-title">Recently updated</h2>
+          <a href="/AtoZAI/">All notes</a>
+        </div>
+        <ul id="updates"></ul>
+      </section>
+    </aside>
+  </div>
 
   <script>
     (() => {
