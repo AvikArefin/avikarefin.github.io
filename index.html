@@ -31,10 +31,17 @@
       padding: 2.5rem clamp(1.5rem, 4vw, 3.5rem) 4rem;
     }
     aside {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
       background: color-mix(in srgb, CanvasText 4%, Canvas);
       border-left: 1px solid color-mix(in srgb, CanvasText 10%, transparent);
-      padding: 2.5rem clamp(1.5rem, 3vw, 2.5rem) 4rem;
+      padding: 2.5rem clamp(1.5rem, 3vw, 2.5rem) 2.5rem;
     }
+    #reference { margin-top: auto; }
     nav {
       display: flex;
       flex-wrap: wrap;
@@ -57,6 +64,8 @@
         min-height: 0;
       }
       aside {
+        position: static;
+        height: auto;
         border-left: none;
         border-top: 1px solid color-mix(in srgb, CanvasText 10%, transparent);
         padding: 2rem 1.5rem 3rem;
@@ -170,14 +179,6 @@
           <li>Industrial Training at Forbes Marshall (2024)</li>
         </ul>
       </section>
-
-      <section aria-labelledby="reference-title">
-        <h2 id="reference-title">Reference</h2>
-        <p><strong>Mizanul Chowdhury</strong></p>
-        <p>Technical Expert and NASA Astrobee Scientist, Technology Roadmap, NASA/MIT Zero Robotics Project</p>
-        <p class="muted">Massachusetts Institute of Technology · Full-time</p>
-        <p><a href="mailto:mizanul.chowdhury@gmail.com">mizanul.chowdhury@gmail.com</a></p>
-      </section>
     </main>
 
     <aside>
@@ -193,6 +194,13 @@
           <a href="/AtoZAI/">All notes</a>
         </div>
         <ul id="updates"></ul>
+      </section>
+      <section id="reference" aria-labelledby="reference-title">
+        <h2 id="reference-title">Reference</h2>
+        <p><strong>Mizanul Chowdhury</strong></p>
+        <p>Technical Expert and NASA Astrobee Scientist, Technology Roadmap, NASA/MIT Zero Robotics Project</p>
+        <p class="muted">Massachusetts Institute of Technology · Full-time</p>
+        <p><a href="mailto:mizanul.chowdhury@gmail.com">mizanul.chowdhury@gmail.com</a></p>
       </section>
     </aside>
   </div>
