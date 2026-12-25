@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Avik Md Emtiaz Arefin - CV</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0.45in 0.6in;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      font: 10pt/1.38 "Times New Roman", Times, serif;
+    }
+    a {
+      color: #111111;
+      text-decoration: none;
+    }
+    header {
+      text-align: center;
+      padding-bottom: 0.45rem;
+      border-bottom: 1.5px solid #111111;
+      margin-bottom: 0.7rem;
+    }
+    h1 {
+      font-size: 19pt;
+      margin: 0 0 0.2rem;
+      letter-spacing: 0.02em;
+      font-weight: 700;
+    }
+    .subtitle {
+      font-size: 10.5pt;
+      margin: 0 0 0.35rem;
+      color: #333333;
+    }
+    .contacts {
+      font-size: 9.5pt;
+      color: #333333;
+    }
+    .contacts span {
+      margin: 0 0.35rem;
+    }
+    section {
+      margin-top: 0.75rem;
+      break-inside: avoid;
+    }
+    h2 {
+      font-size: 9.8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      font-weight: 700;
+      margin: 0 0 0.35rem;
+      padding-bottom: 0.12rem;
+      border-bottom: 0.75px solid #444444;
+    }
+    .entry {
+      margin-top: 0.42rem;
+      break-inside: avoid;
+    }
+    .entry:first-of-type {
+      margin-top: 0;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+    }
+    .row strong {
+      font-size: 10.5pt;
+    }
+    .date, .meta {
+      font-size: 9.5pt;
+      color: #444444;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+    .subline {
+      font-size: 9.8pt;
+      font-style: italic;
+      color: #333333;
+      margin: 0.05rem 0 0.15rem;
+    }
+    p {
+      margin: 0.15rem 0 0;
+    }
+    ul {
+      margin: 0.18rem 0 0;
+      padding-left: 1.2rem;
+    }
+    li {
+      margin: 0.2rem 0;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 0.2rem 0.85rem;
+      margin-top: 0.2rem;
+    }
+    .skills-grid strong {
+      white-space: nowrap;
+    }
+    .ref-block p {
+      margin: 0.1rem 0 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Avik Md Emtiaz Arefin</h1>
+    <p class="subtitle">Mechatronics Engineer · Robotics &amp; Applied AI | Cortex Technologies</p>
+    <p class="contacts">
+      <a href="mailto:avik.me.arefin@gmail.com">avik.me.arefin@gmail.com</a>
+      <span>|</span>
+      <a href="https://avikarefin.github.io">avikarefin.github.io</a>
+      <span>|</span>
+      <a href="https://linkedin.com/in/avik-arefin">linkedin.com/in/avik-arefin</a>
+      <span>|</span>
+      <a href="https://github.com/AvikArefin">github.com/AvikArefin</a>
+    </p>
+  </header>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="entry">
+      <div class="row">
+        <strong>Aethes Corporation, USA</strong>
+        <span class="date">Mar 2025 – Present</span>
+      </div>
+      <div class="subline">Armor Gold Secure Locker</div>
+      <ul>
+        <li>Implemented real-time video and audio communication between the server and digital locker using WebRTC and WebSocket.</li>
+        <li>Integrated an on-device AI runner for the Aethes Armor Gold Locker.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <strong>Cortex Technologies</strong>
+        <span class="meta">Robotics &amp; Prototyping</span>
+      </div>
+      <ul>
+        <li>Conducting robotics and applied AI research, including tactile reinforcement learning for soft robotic grasping.</li>
+        <li>Helping founders turn hardware device ideas into working prototypes.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <strong>Forbes Marshall</strong>
+        <span class="date">2024</span>
+      </div>
+      <div class="subline">Industrial Training</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Research &amp; Projects</h2>
+
+    <div class="entry">
+      <div class="row">
+        <strong>Visionless Soft Robotic Grasping by Touch and RL</strong>
+        <span class="meta"><a href="https://cortextech.dev/research/visionless-soft-robotic-grasping-by-touch-and-rl/">cortextech.dev</a></span>
+      </div>
+      <p>Research on visionless soft robotic grasping using tactile feedback and reinforcement learning.</p>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <strong>R8</strong>
+        <span class="date">Feb 2022 – Present</span>
+      </div>
+      <p>Online handwriting detection and handwriting generation model paired with a tile-based infinite canvas and custom vertex generation. Demo: <a href="https://avikarefin.github.io/r8/">avikarefin.github.io/r8/</a></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Honors &amp; Awards</h2>
+    <ul>
+      <li><strong>4th Place Worldwide</strong>, Japan Aerospace Exploration Agency (JAXA) and NASA 6th Kibo Robot Programming Challenge (2025).</li>
+      <li><strong>Top 10 Finalist (Team Bangladesh, South Pacific Region)</strong>, Huawei Seeds for the Future &amp; Tech4Good competition, China (2024).</li>
+      <li><strong>2nd Place in Bangladesh</strong>, JAXA–NASA 5th Kibo Robot Programming Challenge (2024).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="row">
+        <strong>B.Sc. in Mechatronics Engineering</strong>
+        <span class="meta">CGPA: 3.73</span>
+      </div>
+      <p>Rajshahi University of Engineering &amp; Technology (RUET), Bangladesh</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+      <strong>Languages:</strong>
+      <span>Python, Dart</span>
+      <strong>AI &amp; Robotics:</strong>
+      <span>PyTorch, TensorFlow, Genesis Simulation, RSL_RL</span>
+      <strong>App &amp; Dev Tools:</strong>
+      <span>Flutter, Git, Android Studio, VS Code</span>
+      <strong>CAD, Simulation &amp; Engine:</strong>
+      <span>Fusion, FluidSim, Godot</span>
+      <strong>Writing:</strong>
+      <span>LaTeX</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Reference</h2>
+    <div class="ref-block">
+      <p><strong>Mizanul Chowdhury</strong></p>
+      <p>Technical Expert and NASA Astrobee Scientist, Technology Roadmap, NASA/MIT Zero Robotics Project</p>
+      <p class="meta" style="white-space: normal;">Massachusetts Institute of Technology · Full-time · Contact available upon request.</p>
+    </div>
+  </section>
+</body>
+</html>

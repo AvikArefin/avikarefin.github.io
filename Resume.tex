@@ -1,0 +1,137 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage[top=0.45in, bottom=0.45in, left=0.6in, right=0.6in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx} % Times-compatible serif font matching the previous CV
+\usepackage{enumitem}
+\usepackage[explicit]{titlesec}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\definecolor{muted}{HTML}{333333}
+\definecolor{dategray}{HTML}{444444}
+\definecolor{rulegray}{HTML}{444444}
+
+% Section heading formatting
+\titleformat{\section}
+  {\fontsize{9.8}{11.5}\selectfont\bfseries}
+  {}
+  {0em}
+  {\MakeUppercase{#1}}
+  [\vspace{1.5pt}{\color{rulegray}\hrule height 0.75pt}]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+
+% List formatting
+\setlist[itemize]{
+  leftmargin=1.35em,
+  itemsep=2pt,
+  parsep=0pt,
+  topsep=2.5pt,
+  partopsep=0pt
+}
+
+% Helper macros
+\newcommand{\entryrow}[2]{%
+  \noindent\textbf{\fontsize{10.5}{12.5}\selectfont #1}\hfill{\fontsize{9.5}{11.5}\selectfont\color{dategray}#2}\par
+}
+\newcommand{\subline}[1]{%
+  \vspace{0.5pt}{\fontsize{9.8}{11.5}\selectfont\textit{\color{muted}#1}}\par
+}
+
+\begin{document}
+
+% ==================== HEADER ====================
+\begin{center}
+  {\fontsize{19}{22}\selectfont\bfseries Avik Md Emtiaz Arefin}\\[3pt]
+  {\fontsize{10.5}{12.5}\selectfont\color{muted}Mechatronics Engineer $\cdot$ Robotics \& Applied AI}\\[3.5pt]
+  {\fontsize{9.5}{11.5}\selectfont\color{muted}%
+    \href{mailto:avik.me.arefin@gmail.com}{avik.me.arefin@gmail.com}
+    \hspace{0.5em}$|$\hspace{0.5em}%
+    \href{https://avikarefin.github.io}{avikarefin.github.io}
+    \hspace{0.5em}$|$\hspace{0.5em}%
+    \href{https://linkedin.com/in/avik-arefin}{linkedin.com/in/avik-arefin}
+    \hspace{0.5em}$|$\hspace{0.5em}%
+    \href{https://github.com/AvikArefin}{github.com/AvikArefin}%
+  }
+\end{center}
+\vspace{-4pt}
+\hrule height 1.25pt
+\vspace{2pt}
+
+% ==================== EDUCATION ====================
+\section{Education}
+
+\entryrow{Rajshahi University of Engineering \& Technology (RUET)}{Rajshahi, Bangladesh}
+\vspace{0.5pt}
+\noindent{\fontsize{9.8}{11.5}\selectfont\textit{\color{muted}B.Sc. in Mechatronics Engineering $|$ CGPA: 3.73}}\hfill{\fontsize{9.5}{11.5}\selectfont\textit{\color{dategray}2022 -- 2026}}\par
+
+% ==================== EXPERIENCE ====================
+\section{Experience}
+
+\entryrow{Cortex Technologies}{2025 -- Present}
+\subline{Robotics \& Prototyping}
+\begin{itemize}
+  \item Conducting robotics and applied AI research, including tactile reinforcement learning for soft robotic grasping.
+  \item Helping founders turn hardware device ideas into working prototypes.
+\end{itemize}
+
+\vspace{6pt}
+\entryrow{Aethes Corporation, USA}{Mar 2025 -- Jan 2026}
+\subline{Armor Gold Secure Locker}
+\begin{itemize}
+  \item Implemented real-time video and audio communication between the server and digital locker using WebRTC and WebSocket.
+  \item Integrated an on-device AI runner for the Aethes Armor Gold Locker.
+\end{itemize}
+
+\vspace{6pt}
+\entryrow{Forbes Marshall}{2024}
+\subline{Industrial Training}
+
+% ==================== RESEARCH & PROJECTS ====================
+\section{Research \& Projects}
+
+\entryrow{Visionless Soft Robotic Grasping by Touch and RL}{\href{https://cortextech.dev/research/visionless-soft-robotic-grasping-by-touch-and-rl/}{cortextech.dev}}
+\vspace{1pt}
+Research on visionless soft robotic grasping using tactile feedback and reinforcement learning.\par
+
+\vspace{6pt}
+\entryrow{R8}{Feb 2022 -- Present}
+\vspace{1pt}
+Online handwriting detection and handwriting generation model paired with a tile-based infinite canvas and custom vertex generation. Demo: \href{https://avikarefin.github.io/r8/}{avikarefin.github.io/r8/}\par
+
+% ==================== HONORS & AWARDS ====================
+\section{Honors \& Awards}
+
+\begin{itemize}[topsep=1pt]
+  \item \textbf{4th Place Worldwide}, Japan Aerospace Exploration Agency (JAXA) and NASA 6th Kibo Robot Programming Challenge (2025).
+  \item \textbf{Top 10 Finalist (Team Bangladesh, South Pacific Region)}, Huawei Seeds for the Future \& Tech4Good competition, China (2024).
+  \item \textbf{2nd Place in Bangladesh}, JAXA--NASA 5th Kibo Robot Programming Challenge (2024).
+\end{itemize}
+
+% ==================== TECHNICAL SKILLS ====================
+\section{Technical Skills}
+
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{@{}l@{\hspace{1.1em}}l@{}}
+  \textbf{Languages:} & Python, Dart \\
+  \textbf{AI \& Robotics:} & PyTorch, TensorFlow, Genesis Simulation, RSL\_RL \\
+  \textbf{App \& Dev Tools:} & Flutter, Git, Android Studio, VS Code \\
+  \textbf{CAD, Simulation \& Engine:} & Fusion, FluidSim, Godot \\
+  \textbf{Writing:} & LaTeX \\
+\end{tabular}
+
+% ==================== REFERENCE ====================
+\section{Reference}
+
+\textbf{Mizanul Chowdhury}\par
+\vspace{1pt}
+Technical Expert and NASA Astrobee Scientist, Technology Roadmap, NASA/MIT Zero Robotics Project\par
+\vspace{1pt}
+{\fontsize{9.5}{11.5}\selectfont\color{dategray}Massachusetts Institute of Technology $\cdot$ Full-time $\cdot$ Contact available upon request.}\par
+
+\end{document}

@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Avik Arefin</title>
-  <meta name="description" content="Avik Arefin — Mechatronics Engineer. 4th worldwide at JAXA-NASA Kibo RPC 2025, Huawei Seeds for the Future 2024 Top 10 Finalist, and robotics/AI researcher at Cortex Technologies.">
-  <meta property="og:title" content="Avik Arefin">
-  <meta property="og:description" content="Mechatronics Engineer. 4th worldwide at JAXA-NASA Kibo RPC 2025, Huawei Seeds for the Future 2024 Top 10 Finalist, and robotics/AI researcher at Cortex Technologies.">
+  <title>Avik Md Emtiaz Arefin</title>
+  <link rel="canonical" href="https://avikarefin.github.io/">
+  <meta name="description" content="Avik Md Emtiaz Arefin: Mechatronics Engineer specializing in robotics and applied AI. 4th worldwide at JAXA–NASA Kibo RPC 2025, Huawei Seeds for the Future 2024 Top 10, and researcher at Cortex Technologies.">
+  <meta property="og:title" content="Avik Md Emtiaz Arefin">
+  <meta property="og:description" content="Mechatronics Engineer · Robotics &amp; Applied AI. 4th worldwide at JAXA–NASA Kibo RPC 2025, Huawei Seeds for the Future 2024 Top 10, and researcher at Cortex Technologies.">
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/86384286?s=256&v=4">
   <meta property="og:type" content="website">
   <link rel="icon" href="https://avatars.githubusercontent.com/u/86384286?s=64&v=4">
@@ -25,7 +26,7 @@
       min-height: 100vh;
     }
     main {
-      max-width: 90ch;
+      max-width: 82ch;
       width: 100%;
       margin: 0 auto;
       padding: 2.5rem clamp(1.5rem, 4vw, 3.5rem) 4rem;
@@ -48,8 +49,7 @@
       gap: 0.5rem 1rem;
       align-items: baseline;
     }
-    #theme {
-      margin-left: auto;
+    .nav-btn {
       background: none;
       border: none;
       padding: 0;
@@ -58,6 +58,7 @@
       cursor: pointer;
       text-decoration: underline;
     }
+    #save-pdf { margin-left: auto; }
     @media (max-width: 760px) {
       .layout {
         grid-template-columns: 1fr;
@@ -71,25 +72,65 @@
         padding: 2rem 1.5rem 3rem;
       }
     }
-    img { display: block; margin-bottom: 1rem; }
-    h1 { font-size: 1.35rem; margin: 0 0 0.25rem; }
-    h2 { font-size: 1rem; margin: 0 0 0.75rem; }
-    h3 { font-size: 0.95rem; margin: 0; font-weight: 600; }
+    @media print {
+      @page { margin: 0.6in; }
+      body { font-size: 10.5pt; line-height: 1.45; }
+      .layout { display: block; min-height: 0; }
+      main { max-width: none; padding: 0; }
+      aside {
+        position: static;
+        height: auto;
+        overflow: visible;
+        background: none;
+        border: none;
+        padding: 0;
+        margin-top: 1.25rem;
+      }
+      aside nav, #log, #theme { display: none !important; }
+      aside section { margin-top: 1rem; padding-top: 0.75rem; }
+      section { margin-top: 1.25rem; break-inside: avoid; }
+      img { width: 72px; height: 72px; margin-bottom: 0.5rem; }
+      a { color: inherit; text-decoration: none; }
+    }
+    img { display: block; margin-bottom: 1rem; border-radius: 2px; }
+    h1 { font-size: 1.45rem; margin: 0 0 0.2rem; letter-spacing: -0.01em; }
+    h2 {
+      font-size: 0.95rem;
+      margin: 0 0 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border-bottom: 1px solid color-mix(in srgb, CanvasText 14%, transparent);
+      padding-bottom: 0.25rem;
+    }
+    h3 { font-size: 0.98rem; margin: 0; font-weight: 700; }
     p { margin: 0.25rem 0 0; }
-    section { margin-top: 2.25rem; }
-    aside section { margin-top: 1.75rem; padding-top: 1.25rem; border-top: 1px solid color-mix(in srgb, CanvasText 12%, transparent); }
+    section { margin-top: 2rem; }
+    aside section {
+      margin-top: 1.75rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid color-mix(in srgb, CanvasText 12%, transparent);
+    }
+    aside h2 { border-bottom: none; padding-bottom: 0; }
     .head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
     .head h2 { margin-bottom: 0; }
-    .contacts { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin-top: 0.5rem; font-size: 0.92em; }
-    .item { margin-top: 1.1rem; }
+    .contacts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 1rem;
+      margin-top: 0.5rem;
+      font-size: 0.92em;
+    }
+    .item { margin-top: 1.15rem; }
     .item:first-of-type { margin-top: 0; }
     ul { padding-left: 1.15rem; margin: 0.35rem 0 0; }
-    li { margin: 0.4rem 0; }
+    li { margin: 0.35rem 0; }
     #updates { list-style: none; padding: 0; margin: 0.75rem 0 0; }
     #updates li { margin: 0.55rem 0; }
-    time { font-variant-numeric: tabular-nums; margin-right: 0.5rem; }
-    .muted { opacity: 0.65; font-size: 0.9em; }
+    time, .date { font-variant-numeric: tabular-nums; }
+    time { margin-right: 0.5rem; }
+    .muted { opacity: 0.68; font-size: 0.9em; }
     .nowrap { white-space: nowrap; }
+    .skills p { line-height: 1.75; }
   </style>
   <script>
     try {
@@ -102,36 +143,54 @@
   <div class="layout">
     <main>
       <header>
-        <img src="https://avatars.githubusercontent.com/u/86384286?s=256&v=4" alt="Avik Arefin" width="112" height="112">
-        <h1>Avik Arefin</h1>
-        <p>Helping founders turn device ideas into working prototypes | Cortex Technologies</p>
+        <img src="https://avatars.githubusercontent.com/u/86384286?s=256&amp;v=4" alt="Avik Md Emtiaz Arefin" width="104" height="104">
+        <h1>Avik Md Emtiaz Arefin</h1>
+        <p>Mechatronics Engineer · Robotics &amp; Applied AI | Cortex Technologies</p>
+        <p class="muted">4th worldwide at JAXA–NASA Kibo RPC 2025 · Huawei Seeds for the Future 2024 Top 10</p>
         <div class="contacts muted">
-          <span>+8801887818779</span>
-          <a href="mailto:ame.arefin@gmail.com">ame.arefin@gmail.com</a>
+          <a href="mailto:avik.me.arefin@gmail.com">avik.me.arefin@gmail.com</a>
           <a href="https://linkedin.com/in/avik-arefin">linkedin.com/in/avik-arefin</a>
           <a href="https://github.com/AvikArefin">github.com/AvikArefin</a>
         </div>
       </header>
 
-      <section aria-labelledby="education-title">
-        <h2 id="education-title">Education</h2>
-        <p><strong>B.Sc. in Mechatronics Engineering</strong></p>
-        <p>Rajshahi University of Engineering &amp; Technology, Bangladesh</p>
-        <p class="muted">CGPA: 3.73</p>
-      </section>
+      <section aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
 
-      <section aria-labelledby="competitions-title">
-        <h2 id="competitions-title">Competitions</h2>
-        <ul>
-          <li>4th Place in the World in the Japan Aerospace Exploration Agency (JAXA) and National Aeronautics and Space Administration (NASA) 6th Kibo Robot Programming Challenge (2025).</li>
-          <li>Finalist of Seeds for the Future Bangladesh 2024 by Huawei; represented Team Bangladesh in the South Pacific region of the Tech4Good competition held by Huawei and secured a top 10 position as a team in China.</li>
-          <li>2nd Place in Bangladesh in the JAXA-NASA 5th Kibo Robot Programming Challenge (2024).</li>
-          <li>Participated in various university-level and national-level technology and tech-biz competitions, including Marico: Over the Wall and the Turkish Airlines Competition.</li>
-        </ul>
+        <div class="item">
+          <div class="head">
+            <h3>Aethes Corporation, USA</h3>
+            <span class="muted nowrap date">Mar 2025 – Present</span>
+          </div>
+          <p class="muted">Armor Gold Secure Locker</p>
+          <ul>
+            <li>Implemented real-time video and audio communication between the server and digital locker using WebRTC and WebSocket.</li>
+            <li>Integrated an on-device AI runner for the Aethes Armor Gold Locker.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="head">
+            <h3>Cortex Technologies</h3>
+            <span class="muted nowrap">Robotics &amp; Prototyping</span>
+          </div>
+          <ul>
+            <li>Conducting robotics and applied AI research, including tactile reinforcement learning for soft robotic grasping.</li>
+            <li>Helping founders turn hardware device ideas into working prototypes.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="head">
+            <h3>Forbes Marshall</h3>
+            <span class="muted nowrap date">2024</span>
+          </div>
+          <p class="muted">Industrial Training</p>
+        </div>
       </section>
 
       <section aria-labelledby="projects-title">
-        <h2 id="projects-title">Projects</h2>
+        <h2 id="projects-title">Research &amp; Projects</h2>
 
         <div class="item">
           <div class="head">
@@ -143,50 +202,51 @@
 
         <div class="item">
           <div class="head">
-            <h3>Armor Gold Secure Locker App</h3>
-            <span class="muted nowrap">Mar 2025 – Present</span>
-          </div>
-          <p>Worked for Aethes Corporation, USA, for their Aethes Armor Gold Locker App.</p>
-          <p>Implemented WebRTC and WebSocket for real-time video and audio communication between the server and the digital locker, along with an on-device AI runner.</p>
-        </div>
-
-        <div class="item">
-          <div class="head">
             <h3>R8</h3>
-            <span class="muted nowrap">Feb 2022 – Present</span>
+            <span class="muted nowrap date">Feb 2022 – Present</span>
           </div>
-          <p>Online handwriting detection and handwriting generation model with a tile-based infinite canvas and custom vertex generation.</p>
-          <p>Demo available at <a href="/r8/">avikarefin.github.io/r8/</a></p>
+          <p>Online handwriting detection and handwriting generation model paired with a tile-based infinite canvas and custom vertex generation.</p>
+          <p>Live demo: <a href="/r8/">avikarefin.github.io/r8/</a></p>
         </div>
       </section>
 
-      <section aria-labelledby="skills-title">
+      <section aria-labelledby="awards-title">
+        <h2 id="awards-title">Honors &amp; Awards</h2>
+        <ul>
+          <li><strong>4th Place Worldwide</strong>, Japan Aerospace Exploration Agency (JAXA) and NASA 6th Kibo Robot Programming Challenge <span class="muted date">(2025)</span>.</li>
+          <li><strong>Top 10 Finalist (Team Bangladesh, South Pacific Region)</strong>, Huawei Seeds for the Future &amp; Tech4Good competition, China <span class="muted date">(2024)</span>.</li>
+          <li><strong>2nd Place in Bangladesh</strong>, JAXA–NASA 5th Kibo Robot Programming Challenge <span class="muted date">(2024)</span>.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <div class="item">
+          <h3>B.Sc. in Mechatronics Engineering</h3>
+          <p>Rajshahi University of Engineering &amp; Technology (RUET), Bangladesh</p>
+          <p class="muted">CGPA: 3.73</p>
+        </div>
+      </section>
+
+      <section class="skills" aria-labelledby="skills-title">
         <h2 id="skills-title">Technical Skills</h2>
         <p>
-          <strong>Languages:</strong> Dart, Python<br>
-          <strong>Technologies:</strong> PyTorch, TensorFlow, Genesis Simulation, RSL_RL, Git, Flutter, Android Studio, VSCode<br>
-          <strong>Game Engine:</strong> Godot<br>
-          <strong>CAD &amp; Simulation:</strong> Fusion, FluidSim<br>
-          <strong>Productivity:</strong> Office Suite (Word, PowerPoint, Excel), Canva, Notion, LaTeX
+          <strong>Languages:</strong> Python, Dart<br>
+          <strong>AI &amp; Robotics:</strong> PyTorch, TensorFlow, Genesis Simulation, RSL_RL<br>
+          <strong>App &amp; Dev Tools:</strong> Flutter, Git, Android Studio, VS Code<br>
+          <strong>CAD, Simulation &amp; Engine:</strong> Fusion, FluidSim, Godot<br>
+          <strong>Writing:</strong> LaTeX
         </p>
-      </section>
-
-      <section aria-labelledby="certifications-title">
-        <h2 id="certifications-title">Certifications</h2>
-        <ul>
-          <li>Seeds for the Future 2024 Top 10 – Huawei</li>
-          <li>4th Internationally in 6th JAXA-NASA Kibo RPC</li>
-          <li>Industrial Training at Forbes Marshall (2024)</li>
-        </ul>
       </section>
     </main>
 
     <aside>
-      <nav aria-label="Projects">
+      <nav aria-label="Links">
         <a href="/AtoZAI/">AtoZAI</a>
         <a href="https://cortextech.dev/services">cortextech</a>
         <a href="/r8/">r8</a>
-        <button id="theme" type="button" aria-label="Toggle theme"></button>
+        <button id="save-pdf" class="nav-btn" type="button" aria-label="Save as PDF">save pdf</button>
+        <button id="theme" class="nav-btn" type="button" aria-label="Toggle theme"></button>
       </nav>
       <section id="log" aria-labelledby="log-title" hidden>
         <div class="head">
@@ -200,7 +260,7 @@
         <p><strong>Mizanul Chowdhury</strong></p>
         <p>Technical Expert and NASA Astrobee Scientist, Technology Roadmap, NASA/MIT Zero Robotics Project</p>
         <p class="muted">Massachusetts Institute of Technology · Full-time</p>
-        <p><a href="mailto:mizanul.chowdhury@gmail.com">mizanul.chowdhury@gmail.com</a></p>
+        <p class="muted">Contact available upon request.</p>
       </section>
     </aside>
   </div>
@@ -220,6 +280,10 @@
         root.dataset.theme = next;
         try { localStorage.setItem('theme', next); } catch {}
         sync();
+      });
+
+      document.getElementById('save-pdf').addEventListener('click', () => {
+        window.print();
       });
     })();
 
